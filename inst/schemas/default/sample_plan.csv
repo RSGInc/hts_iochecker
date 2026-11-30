@@ -1,5 +1,5 @@
 column_name,data_type,required,tests,description
-bg_geoid,character,TRUE,rows_distinct,
+bg_geoid,character,TRUE,rows_distinct & col_vals_regex(regex='^[0-9]{12}$'),
 segment_num,character,TRUE,col_vals_not_null,
 segment_name,character,TRUE,col_vals_not_null,
 ref_count_hh,numeric,TRUE,"col_vals_gte(value=0)",
